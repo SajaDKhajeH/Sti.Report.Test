@@ -1,0 +1,4 @@
+.vs/
+*/obj/
+*.pdb
+/Sti.Report.Test/bin/Debug/Sti.Report.Test.exe
